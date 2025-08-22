@@ -1,0 +1,19 @@
+import { useState } from 'react';
+
+function HookDemo1() {
+    console.log("HookDemo1 component rendered");
+
+    let [count, setCount] = useState(0)
+  return (
+    <>
+      <h1>Hook Demo 1</h1>
+      <div align='center'>
+        Count: {count} <br />
+
+        <button onClick={() => setCount(count + 1)}>Button</button>
+      </div>
+      
+    </>
+  );
+}
+export default HookDemo1;
